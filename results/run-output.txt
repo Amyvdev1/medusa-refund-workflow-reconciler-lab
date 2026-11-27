@@ -1,0 +1,18 @@
+{
+  "as_reported": {
+    "refund_requests": 1000,
+    "http_400_returned": 71,
+    "refunds_without_credit_line": 71,
+    "unrecorded_refund_cents": 106500,
+    "carts_failed_after_capture_of_200": 27,
+    "resurrected_sessions_after_full_refund": 27
+  },
+  "guarded": {
+    "refund_requests": 1000,
+    "http_400_returned": 71,
+    "refunds_without_credit_line": 0,
+    "unrecorded_refund_cents": 0,
+    "carts_failed_after_capture_of_200": 27,
+    "resurrected_sessions_after_full_refund": 0
+  }
+}

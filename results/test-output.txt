@@ -1,0 +1,14 @@
+✔ #17947 as reported: 400 returned, but provider refund exists with no credit line -> flagged (1.577131ms)
+✔ #17947 guarded: validation first, no money moves on 400 (0.148806ms)
+✔ NEGATIVE: normal refund with credit line is not flagged (0.123061ms)
+✔ NEGATIVE: guarded retry of the same refund does not refund twice (0.115625ms)
+✔ #17948 as reported: refunded payment + resurrected active session -> flagged; guarded -> clean (0.207875ms)
+✔ NEGATIVE: active session on an un-captured cart is not flagged (0.092649ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 93.357244
